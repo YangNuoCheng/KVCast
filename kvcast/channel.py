@@ -1,4 +1,8 @@
-"""Wireless multicast rate and block-fading reception model (Section III-C).
+"""Wireless multicast rate and block-fading reception model (Sections III-C, V-A).
+
+Section III-C compares the Shannon achievable rate ``W log2(1 + gamma_u)`` with
+the packet length to obtain the required spectral efficiency and the reception
+probability. Section V-A adds the quantizer-parameter overhead.
 
 All rates are in bit/s/Hz, durations in seconds, bandwidths in Hz and mean
 SNRs in linear scale. A packet holds one key and one value per retained
